@@ -6,15 +6,15 @@ The VBA code below overcomes the above mentioned limitations and works in Micros
 
 
 ### How to use the code to count colored cells and sum their values
-1. Add the above code to your worksheet as explained in the [first example](https://alm-github.systems.uk.hsbc/43872555/MyCodes/blob/master/Excel_Functions/Count_or_Sum_cells_by_color_in_Excel_Sheet.txt).
+1. Add the above code to your worksheet as explained in the [first example](https://github.com/csxavier/Few-Codes/blob/master/Excel_Functions/Count_or_Sum_cells_by_color_in_Excel_Sheet.txt).
 2. Select a range or ranges where you want to count colored cells or/and sum by color if you have numerical data.
 3. Press and hold `Ctrl`, select one cell with the needed color, and then release the `Ctrl` key.
 4. Press `Alt+F8` to open the list of macros in your workbook.
 5. Select the **SumCountByConditionalFormat** macro and click **Run**.
-![Running a macro to count and sum cells colored using conditional formatting](https://alm-github.systems.uk.hsbc/43872555/MyCodes/blob/master/Images/count-color-cells-macro.png?raw=true)
+![Running a macro to count and sum cells colored using conditional formatting](https://github.com/csxavier/Few-Codes/blob/master/Images/count-color-cells-macro.png?raw=true)
 
 As a result, you will see the following message:
-![The count, sum and color code of cells colored with conditional formatting](https://alm-github.systems.uk.hsbc/43872555/MyCodes/blob/master/Images/count-color-sum.png?raw=true)
+![The count, sum and color code of cells colored with conditional formatting](https://github.com/csxavier/Few-Codes/blob/master/Images/count-color-sum.png?raw=true)
 
 For this example, we selected the Qty. column and got the following numbers:
 

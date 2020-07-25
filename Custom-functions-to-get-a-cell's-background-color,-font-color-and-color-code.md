@@ -16,7 +16,7 @@ In the above example, we used the following formula to count cells by color =Cou
 * **GetCellFontColor(cell)** - returns the color code of the font color of a specified cell.
 * **GetCellColor(cell)** - returns the color code of the background color of a specified cell.
 
-![The formula to get the color code](https://alm-github.systems.uk.hsbc/43872555/MyCodes/blob/master/Images/cell-color-code.png?raw=true)
+![The formula to get the color code](https://github.com/csxavier/Few-Codes/blob/master/Images/cell-color-code.png?raw=true)
 
 Well, counting cells based on color and getting the sum of colored cells was pretty easy, wasn't it? Of course if you have that little VBA gem that makes the magic happen : ) But what if you do not color cells manually and rather use conditional formatting.
 
