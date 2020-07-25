@@ -1,1 +1,1 @@
-Welcome to the Few-Codes wiki!
+Welcome to the MyCodes wiki!
